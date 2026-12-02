@@ -32,6 +32,15 @@
     <ClInclude Include="RKE\shell_interface\calcium_interface.h">
       <Filter>源文件\shell_interface</Filter>
     </ClInclude>
+    <ClInclude Include="RKE\__project_data.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="RKE\__scl_unix_linux.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="RKE\__scl_ms_windows.h">
+      <Filter>源文件</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <None Include="README.MD">

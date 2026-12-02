@@ -145,6 +145,9 @@
     <ClInclude Include="RKE\include.h" />
     <ClInclude Include="RKE\shell_interface\calcium_interface.h" />
     <ClInclude Include="RKE\__cheader.h" />
+    <ClInclude Include="RKE\__project_data.h" />
+    <ClInclude Include="RKE\__scl_ms_windows.h" />
+    <ClInclude Include="RKE\__scl_unix_linux.h" />
   </ItemGroup>
   <ItemGroup>
     <None Include="README.MD" />

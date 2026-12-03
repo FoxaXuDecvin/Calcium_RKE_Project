@@ -1,4 +1,4 @@
-//CALCIUM REBUILD KERNEL EDITION
+﻿//CALCIUM REBUILD KERNEL EDITION
 //Calcium RKE@  FoxaXu 
 
 //Calcium RKE是基于Calcium重构的一个项目，作用是重构整个Calcium的内核与执行解释器
@@ -7,8 +7,17 @@
 
 #include "__cheader.h"
 
-int main() {
-	//RKE Header
+int main(int __CRT_Argument_Size, char* __CRT_Argument_Vector[]) {
+	//RKE CPP
+
+	//传参，将CRT参数继承到RKE内核全局变量中
+	__rke_argument_size = __CRT_Argument_Size;
+	__rke_argument_vector = __CRT_Argument_Vector;
+
+	//PRINTER
+	
+	//调用模块处理默认参数
+	__$rke_argument_proc();
 
 	__$ci_type_start_message();
 

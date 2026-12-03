@@ -1,9 +1,15 @@
 //CPP HEADER LIST
+//Assembled All Includers
 
 //BASE HEADER
 #include "include.h"
 #include "__project_data.h"
 
-//RESOURCES
-#include "shell_interface/calcium_interface.h";
+//KERNEL
+#include "kernel/__default_string.h"
+#include "kernel/__envs.h"
+#include "kernel/__settings_module.h"
 
+//RESOURCES
+#include "shell_interface/calcium_interface.h"
+#include "shell_interface/calcium_argument.h"

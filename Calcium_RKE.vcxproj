@@ -139,10 +139,19 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="RKE\rke.cpp" />
+    <ClCompile Include="RKE\rke.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="RKE\sourcemaker.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="RKE\include.h" />
+    <ClInclude Include="RKE\kernel\__default_string.h" />
+    <ClInclude Include="RKE\kernel\__envs.h" />
+    <ClInclude Include="RKE\kernel\__settings_module.h" />
+    <ClInclude Include="RKE\shell_interface\calcium_argument.h" />
     <ClInclude Include="RKE\shell_interface\calcium_interface.h" />
     <ClInclude Include="RKE\__cheader.h" />
     <ClInclude Include="RKE\__project_data.h" />

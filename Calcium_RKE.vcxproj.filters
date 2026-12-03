@@ -16,9 +16,15 @@
     <Filter Include="源文件\shell_interface">
       <UniqueIdentifier>{f58f1dcc-c1c0-4548-a2bd-c42ae9c7b478}</UniqueIdentifier>
     </Filter>
+    <Filter Include="源文件\kernel">
+      <UniqueIdentifier>{e56f4165-bf92-403e-9a42-45c14b2ada96}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="RKE\rke.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="RKE\sourcemaker.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
   </ItemGroup>
@@ -40,6 +46,18 @@
     </ClInclude>
     <ClInclude Include="RKE\__scl_ms_windows.h">
       <Filter>源文件</Filter>
+    </ClInclude>
+    <ClInclude Include="RKE\shell_interface\calcium_argument.h">
+      <Filter>源文件\shell_interface</Filter>
+    </ClInclude>
+    <ClInclude Include="RKE\kernel\__settings_module.h">
+      <Filter>源文件\kernel</Filter>
+    </ClInclude>
+    <ClInclude Include="RKE\kernel\__default_string.h">
+      <Filter>源文件\kernel</Filter>
+    </ClInclude>
+    <ClInclude Include="RKE\kernel\__envs.h">
+      <Filter>源文件\kernel</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>

@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="Calcium_RKE.vcxproj" />
+  <Project Path="Calcium_RKE.vcxproj" Id="5a3d4a51-1b1b-477c-9384-3f29bdbf3ab4" />
 </Solution>

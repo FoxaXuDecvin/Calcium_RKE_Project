@@ -24,9 +24,6 @@
     <ClCompile Include="RKE\rke.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
-    <ClCompile Include="RKE\sourcemaker.cpp">
-      <Filter>源文件</Filter>
-    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="RKE\include.h">

@@ -2,5 +2,5 @@
 
 #include "include.h"
 
-const std::string __$RKE_VERSION = "BUILD_CO_VID_2";
-const int __$RKE_VERSION_BINNUM = 2;
+const std::string __$RKE_VERSION = "BUILD_CO_VID_3";
+const int __$RKE_VERSION_BINNUM = 3;

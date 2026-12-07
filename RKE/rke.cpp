@@ -19,7 +19,9 @@ int main(int __CRT_Argument_Size, char* __CRT_Argument_Vector[]) {
 	//调用模块处理默认参数
 	__$rke_argument_proc();
 
-	__$ci_type_start_message();
+	//Module Work 
+
+	if(__s_type_start_message)__$ci_type_start_message();
 
 	return 0;
 }

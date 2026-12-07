@@ -4,3 +4,4 @@
 
 //GLOBAL SETTINGS
 
+bool __s_type_start_message = true;

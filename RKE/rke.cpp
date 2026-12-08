@@ -19,9 +19,10 @@ int main(int __CRT_Argument_Size, char* __CRT_Argument_Vector[]) {
 	//调用模块处理默认参数
 	__$rke_argument_proc();
 
-	//Module Work 
+	//进入主模块 
 
-	if(__s_type_start_message)__$ci_type_start_message();
+	if(__RKE_STATUS == __RKE_STATUS_BASIC_TYPE)if(__s_type_start_message != false)__$ci_type_start_message();
+	if(__RKE_STATUS == __RKE_STATUS_PRE_HANDLE_FAILED)__$ci_type_prehandle_fail_msg();
 
 	return 0;
 }

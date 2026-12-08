@@ -19,6 +19,9 @@
     <Filter Include="源文件\kernel">
       <UniqueIdentifier>{e56f4165-bf92-403e-9a42-45c14b2ada96}</UniqueIdentifier>
     </Filter>
+    <Filter Include="源文件\systemlibrary">
+      <UniqueIdentifier>{dcb946d0-4a63-4a2e-9cd6-7ec953835b3f}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="RKE\rke.cpp">
@@ -56,10 +59,24 @@
     <ClInclude Include="RKE\kernel\__envs.h">
       <Filter>源文件\kernel</Filter>
     </ClInclude>
+    <ClInclude Include="resource.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="RKE\systemlibrary\__microsoft_windows_rke_comp_layer.h">
+      <Filter>源文件\systemlibrary</Filter>
+    </ClInclude>
+    <ClInclude Include="RKE\systemlibrary\__unix_type_system_rke_comp_layer.h">
+      <Filter>源文件\systemlibrary</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <None Include="README.MD">
       <Filter>资源文件</Filter>
     </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Calcium_RKE.rc">
+      <Filter>资源文件</Filter>
+    </ResourceCompile>
   </ItemGroup>
 </Project>

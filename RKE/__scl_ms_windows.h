@@ -8,3 +8,6 @@
 #include <string>
 #include <vector>
 #include<ShlObj.h>
+
+//Library
+#include "systemlibrary/__microsoft_windows_rke_comp_layer.h"

@@ -151,6 +151,7 @@
     <ClInclude Include="RKE\kernel\__settings_module.h" />
     <ClInclude Include="RKE\shell_interface\calcium_argument.h" />
     <ClInclude Include="RKE\shell_interface\calcium_interface.h" />
+    <ClInclude Include="RKE\shell_interface\execute.h" />
     <ClInclude Include="RKE\systemlibrary\__microsoft_windows_rke_comp_layer.h" />
     <ClInclude Include="RKE\systemlibrary\__unix_type_system_rke_comp_layer.h" />
     <ClInclude Include="RKE\__cheader.h" />

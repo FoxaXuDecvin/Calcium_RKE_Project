@@ -22,7 +22,10 @@ int main(int __CRT_Argument_Size, char* __CRT_Argument_Vector[]) {
 	//进入主模块 
 
 	if(__RKE_STATUS == __RKE_STATUS_BASIC_TYPE)if(__s_type_start_message != false)__$ci_type_start_message();
+	
 	if(__RKE_STATUS == __RKE_STATUS_PRE_HANDLE_FAILED)__$ci_type_prehandle_fail_msg();
 
-	return 0;
+	if (__RKE_STATUS == __RKE_STATUS_DIRECT_EXECUTE)_$ci_start_execute();
+
+	return AppFramework_ret_int;
 }

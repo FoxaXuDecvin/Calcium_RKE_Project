@@ -1,5 +1,5 @@
 //CPP HEADER LIST
-//Assembled All Includers
+//Assemble All Includers
 
 //BASE HEADER
 #include "include.h"
@@ -13,3 +13,4 @@
 //RESOURCES
 #include "shell_interface/calcium_interface.h"
 #include "shell_interface/calcium_argument.h"
+#include "shell_interface/execute.h"

@@ -58,6 +58,11 @@ bool __$rke_api_resolve_args(std::string argument_str) {
 		__s_type_start_message = false;
 		return true;
 	}
+	if (argument_str == "--force-use-utf8") {
+		__rkeapi_set_force_utf_8();
+		return true;
+	}
+
 	if (argument_str == "--script") {
 		//select script file
 		//自动获取ct_size + 1
@@ -73,6 +78,7 @@ bool __$rke_api_resolve_args(std::string argument_str) {
 
 		//File exist and can be accessable
 		__source_select_script = TempEnvs;
+		__RKE_STATUS = __RKE_STATUS_DIRECT_EXECUTE;
 
 		return true;
 	}

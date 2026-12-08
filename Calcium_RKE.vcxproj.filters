@@ -68,6 +68,9 @@
     <ClInclude Include="RKE\systemlibrary\__unix_type_system_rke_comp_layer.h">
       <Filter>源文件\systemlibrary</Filter>
     </ClInclude>
+    <ClInclude Include="RKE\shell_interface\execute.h">
+      <Filter>源文件\shell_interface</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <None Include="README.MD">

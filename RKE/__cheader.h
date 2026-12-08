@@ -10,6 +10,9 @@
 #include "kernel/__envs.h"
 #include "kernel/__settings_module.h"
 
+//Kernel Module
+#include "kernel/__rke_engine_script_loader.h"
+
 //RESOURCES
 #include "shell_interface/calcium_interface.h"
 #include "shell_interface/calcium_argument.h"

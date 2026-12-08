@@ -148,6 +148,7 @@
     <ClInclude Include="RKE\include.h" />
     <ClInclude Include="RKE\kernel\__default_string.h" />
     <ClInclude Include="RKE\kernel\__envs.h" />
+    <ClInclude Include="RKE\kernel\__rke_engine_script_loader.h" />
     <ClInclude Include="RKE\kernel\__settings_module.h" />
     <ClInclude Include="RKE\shell_interface\calcium_argument.h" />
     <ClInclude Include="RKE\shell_interface\calcium_interface.h" />

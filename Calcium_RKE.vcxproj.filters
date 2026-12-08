@@ -71,6 +71,9 @@
     <ClInclude Include="RKE\shell_interface\execute.h">
       <Filter>源文件\shell_interface</Filter>
     </ClInclude>
+    <ClInclude Include="RKE\kernel\__rke_engine_script_loader.h">
+      <Filter>源文件\kernel</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <None Include="README.MD">

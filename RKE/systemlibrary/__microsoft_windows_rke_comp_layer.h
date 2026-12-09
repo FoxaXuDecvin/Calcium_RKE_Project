@@ -1,4 +1,5 @@
 #include"__scl_ms_windows.h"
+#include"__public_use_libr_rke.h"
 
 //ms win Compatible Layer
 bool __rkeapi_file_accessable(const std::string& filename) {

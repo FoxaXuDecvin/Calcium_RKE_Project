@@ -8,7 +8,7 @@
 #define __RKE_STATUS_PRE_HANDLE_FAILED "RKE_PH_FAIL"
 #define __RKE_STATUS_DIRECT_EXECUTE "RKE_DIRECT_EXEC"
 #define __RKE_STATUS_BASIC_TYPE "RKE_BASIC_TYPE"
-
+#define __RKE_STATUS_HELP_TYPE "RKE_HELP_TYPE"
 
 //变量组
 int __rke_argument_size;

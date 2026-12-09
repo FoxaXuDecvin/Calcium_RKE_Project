@@ -63,6 +63,11 @@ bool __$rke_api_resolve_args(std::string argument_str) {
 		return true;
 	}
 
+	if (argument_str == "--help") {
+		__RKE_STATUS = __RKE_STATUS_HELP_TYPE;
+		return true;
+	}
+
 	if (argument_str == "--script") {
 		//select script file
 		//自动获取ct_size + 1

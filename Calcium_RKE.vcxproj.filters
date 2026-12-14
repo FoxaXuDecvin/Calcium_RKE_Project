@@ -77,6 +77,9 @@
     <ClInclude Include="RKE\systemlibrary\__public_use_libr_rke.h">
       <Filter>源文件\systemlibrary</Filter>
     </ClInclude>
+    <ClInclude Include="RKE\kernel\__thread_script_main.h">
+      <Filter>源文件\kernel</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <None Include="README.MD">

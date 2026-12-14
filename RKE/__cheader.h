@@ -9,6 +9,7 @@
 #include "kernel/__default_string.h"
 #include "kernel/__envs.h"
 #include "kernel/__settings_module.h"
+#include "kernel/__thread_script_main.h"
 
 //Kernel Module
 #include "kernel/__rke_engine_script_loader.h"
